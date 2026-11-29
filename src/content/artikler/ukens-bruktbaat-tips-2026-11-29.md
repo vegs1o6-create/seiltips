@@ -2,6 +2,7 @@
 title: "Tre gode bruktbåtkjøp på Finn.no akkurat nå"
 description: "Vi har sammenlignet bruktbåter på Finn.no og plukket ut tre interessante kjøp for ulike budsjetter og behov."
 pubDate: 2026-11-29T22:37:11.494Z
+image: "/instagram/ukens-bruktbaat-tips-2026-11-29.png"
 tags: ["bruktbåt", "finn.no", "kjøpsguide"]
 sources: ["https://www.finn.no/mobility/item/458846216", "https://www.finn.no/mobility/item/480161310", "https://www.finn.no/mobility/item/469051683"]
 ---
