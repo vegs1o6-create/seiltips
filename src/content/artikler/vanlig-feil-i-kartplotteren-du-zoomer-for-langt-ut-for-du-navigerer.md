@@ -2,6 +2,7 @@
 title: "Vanlig feil i kartplotteren: Du zoomer for langt ut før du navigerer"
 description: "Et oversiktskart er ikke nok når du nærmer deg land. Slik bruker du kartplotteren med riktig målestokk og bedre sikkerhetsmargin."
 pubDate: 2026-11-29T15:25:46.267Z
+image: "/instagram/vanlig-feil-i-kartplotteren-du-zoomer-for-langt-ut-for-du-navigerer.png"
 tags: ["navigasjon", "sjøkart", "kartplotter"]
 sources: ["https://www.kartverket.no/til-sjos/sjokart/korleis-forsta-sjokartet", "https://www.kartverket.no/til-sjos/sjokart/oppdatere-sjokart", "https://www.kartverket.no/til-sjos/kart/sjokart-til-kartplottere", "https://www.kystverket.no/sjovegen/farleder---vegen-til-sjos/etterretning-for-sjofarende-efs/"]
 ---
