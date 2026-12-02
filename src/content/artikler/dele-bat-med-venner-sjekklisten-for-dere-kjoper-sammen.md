@@ -2,6 +2,7 @@
 title: "Dele båt med venner: Sjekklisten før dere kjøper sammen"
 description: "Deleie kan gjøre båtlivet rimeligere, men bare hvis dere avklarer bruk, kostnader og salg før kjøpet."
 pubDate: 2026-12-02T02:01:05.143Z
+image: "/instagram/dele-bat-med-venner-sjekklisten-for-dere-kjoper-sammen.png"
 tags: ["økonomi", "deleie", "båtliv"]
 sources: ["https://www.forbrukerradet.no/kontrakter/bat/kjop-av-fritidsbat/", "https://sagaadvokat.no/sameieavtale", "https://sagaadvokat.no/sameieloven", "https://www.dsb.no/produkter-og-forbrukertjenester/forbrukertjenester/batutleie/"]
 ---
