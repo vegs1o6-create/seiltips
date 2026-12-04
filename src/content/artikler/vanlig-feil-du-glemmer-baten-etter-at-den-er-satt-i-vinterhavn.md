@@ -2,6 +2,7 @@
 title: "Vanlig feil: Du glemmer båten etter at den er satt i vinterhavn"
 description: "Vinterbåten trenger mer enn en god fortøyning. Slik lager du en enkel tilsynsrutine før vind, is og høyvann gjør skade."
 pubDate: 2026-12-04T14:39:35.753Z
+image: "/instagram/vanlig-feil-du-glemmer-baten-etter-at-den-er-satt-i-vinterhavn.png"
 tags: ["vinterhavn", "fortøyning"]
 sources: ["https://www.sdir.no/nyheter/sikker-vinterhavn/", "https://rs.no/sikker-til-sjos/fortoy-for-storm/", "https://rs.no/sikker-til-sjos/husk-a-fore-tilsyn-med-baten/", "https://www.if.no/magasinet/bat/vinterpass-av-baten"]
 ---
