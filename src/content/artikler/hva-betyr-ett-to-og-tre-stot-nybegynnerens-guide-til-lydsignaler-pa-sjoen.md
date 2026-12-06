@@ -2,6 +2,7 @@
 title: "Hva betyr ett, to og tre støt? Nybegynnerens guide til lydsignaler på sjøen"
 description: "Lær de viktigste fløytesignalene for møte, kursendring, forbikjøring og fare – forklart enkelt for deg som er ny på sjøen."
 pubDate: 2026-12-06T15:31:32.952Z
+image: "/instagram/hva-betyr-ett-to-og-tre-stot-nybegynnerens-guide-til-lydsignaler-pa-sjoen.png"
 tags: ["sikkerhet", "sjøveisreglene", "nybegynner"]
 sources: ["https://lovdata.no/dokument/SF/forskrift/1975-12-01-5/KAPITTEL_1-4-3", "https://www.sdir.no/fritidsbat/regelverk-for-fritidsbat/Sjoveisreglene/", "https://rs.no/sikker-til-sjos/sjoveisreglene-du-bor-kunne/", "https://ialacolreg.com/no/sound-signals"]
 ---
