@@ -2,6 +2,7 @@
 title: "Papirkart som backup: Slik planlegger du en kort rute steg for steg"
 description: "Lær å lage en enkel papirkart-rute med kurs, avstand og kontrollpunkter før du legger fra kai."
 pubDate: 2026-12-08T18:04:19.511Z
+image: "/instagram/papirkart-som-backup-slik-planlegger-du-en-kort-rute-steg-for-steg.png"
 tags: ["navigasjon", "sjøkart"]
 sources: ["https://www.kartverket.no/til-sjos/sjokart/bruk-sjokart-fa-ei-betre-oppleving-pa-sjoen", "https://www.kartverket.no/til-sjos/kart/sjokart-til-kartplottere", "https://www.sdir.no/fritidsbat/sertifikater/batforerbevis/pensum-til-batforerproven/", "https://rs.no/sikker-til-sjos/kjenner-du-sjomerkene/", "https://www.seilmagasinet.no/icc-utsjekk-navigasjon-og-sjomannskap-seiling-for-dummies/planlegging-av-seilingsrute/585345"]
 ---
