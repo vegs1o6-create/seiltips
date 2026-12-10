@@ -2,6 +2,7 @@
 title: "Startlinjen i klubbregattaen: Derfor betyr vinkelen mer enn du tror"
 description: "En startlinje på tvers av vinden gir en jevnere start. Slik påvirker vinkelen taktikken og valgene dine før startsignalet."
 pubDate: 2026-12-10T22:23:22.834Z
+image: "/instagram/startlinjen-i-klubbregattaen-derfor-betyr-vinkelen-mer-enn-du-tror.png"
 tags: ["kappseilas", "klubbregatta", "start"]
 sources: ["https://media.sailing.org/sailingparis2024/wp-content/uploads/2024/07/30083937/WS-Race-Management-Policies-Fleet-Racing-January-2024.pdf", "https://www.sailing.org/wp-content/uploads/2026/04/2025-2028-RRS-with-Changes-and-Corrections.pdf", "https://www.seilmagasinet.no/kappseilingsregler-slik-bli-du-en-regattaseiler/regattaregler-og-seilingsbestemmelser/695628", "https://www.seilmagasinet.no/eira-naustvik-norrating-regattadeltagelse/slik-blir-du-en-regattaseiler/695136"]
 ---
