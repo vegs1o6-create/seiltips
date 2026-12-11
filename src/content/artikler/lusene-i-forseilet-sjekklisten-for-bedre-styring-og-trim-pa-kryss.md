@@ -2,6 +2,7 @@
 title: "Lusene i forseilet: Sjekklisten for bedre styring og trim på kryss"
 description: "Lær å lese lusene i forseilet og finn ut når du skal styre, slippe ut eller trimme inn skjøtet."
 pubDate: 2026-12-11T23:14:45.083Z
+image: "/instagram/lusene-i-forseilet-sjekklisten-for-bedre-styring-og-trim-pa-kryss.png"
 tags: ["seiltrim", "seilteknikk"]
 sources: ["https://www.seilmagasinet.no/seiltrim-ukens-seilertips/ukens-seilertips-fra-nsf-lus-i-seilet/592949", "https://www.uksailmakers.com/encyclopedia/sailing-to-the-telltales/", "https://www.sailingworld.com/how-to/how-to-use-jib-telltales/"]
 ---
