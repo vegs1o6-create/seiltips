@@ -2,6 +2,7 @@
 title: "Slik sjekker du landstrømmen før vinteren"
 description: "Skal båten ligge i sjøen gjennom vinteren? Følg denne enkle sjekklisten for tryggere landstrøm, lading og varme om bord."
 pubDate: 2026-12-12T23:01:31.857Z
+image: "/instagram/slik-sjekker-du-landstrommen-for-vinteren.png"
 tags: ["vinterbåt", "landstrøm"]
 sources: ["https://rs.no/sikker-til-sjos/strom-hele-vinteren/", "https://elsikkerhetsportalen.no/lnett/elsjekk-av-baten/", "https://www.dsb.no/elsikkerhet/maritime-elektriske-anlegg/", "https://rs.no/sikker-til-sjos/tips-for-vinteropplag/"]
 ---
