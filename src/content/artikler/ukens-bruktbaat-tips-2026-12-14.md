@@ -2,6 +2,7 @@
 title: "Tre gode bruktbåtkjøp på Finn.no akkurat nå"
 description: "Vi har sammenlignet tre seilbåter på Finn.no som gir mye plass, utstyr og seilglede for pengene."
 pubDate: 2026-12-14T06:16:42.389Z
+image: "/instagram/ukens-bruktbaat-tips-2026-12-14.png"
 tags: ["bruktbåt", "finn.no", "kjøpsguide"]
 sources: ["https://www.finn.no/mobility/item/463817955?ci=1", "https://www.finn.no/mobility/item/400739920", "https://www.finn.no/mobility/item/456528423?ci=1"]
 ---
