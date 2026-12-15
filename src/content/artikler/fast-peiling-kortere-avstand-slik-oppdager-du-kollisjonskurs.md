@@ -2,6 +2,7 @@
 title: "Fast peiling, kortere avstand: Slik oppdager du kollisjonskurs"
 description: "Lær hvorfor fast peiling er et viktig faresignal, og hvordan du kan oppdage kollisjonskurs før situasjonen blir kritisk."
 pubDate: 2026-12-15T01:21:29.910Z
+image: "/instagram/fast-peiling-kortere-avstand-slik-oppdager-du-kollisjonskurs.png"
 tags: ["sikkerhet", "sjøveisreglene"]
 sources: ["https://lovdata.no/dokument/SF/forskrift/1975-12-01-5/KAPITTEL_1-2-5", "https://lovdata.no/dokument/SF/forskrift/1975-12-01-5/KAPITTEL_1-2-6", "https://www.sdir.no/fritidsbat/regelverk-for-fritidsbat/Sjoveisreglene/", "https://www.rya.org.uk/water-safety/safe-speed-and-proper-look-out/"]
 ---
