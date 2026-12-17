@@ -2,6 +2,7 @@
 title: "Sektorlys på sjøen: Sjekklisten som gjør fyrlyktene enklere å lese"
 description: "Rødt, grønt eller hvitt lys? Slik bruker du sektorlys sammen med sjøkart og andre merker."
 pubDate: 2026-12-17T12:49:23.091Z
+image: "/instagram/sektorlys-pa-sjoen-sjekklisten-som-gjor-fyrlyktene-enklere-a-lese.png"
 tags: ["navigasjon", "fyrlykter"]
 sources: ["https://www.kystverket.no/sjovegen/fyr-lykter-og-sjomerker/fyrlykter/", "https://www.kystverket.no/sjovegen/fyr-lykter-og-sjomerker/norsk-fyrliste/", "https://www.kystverket.no/nyheter/2024/iala-omleggingen-av-sjomerking-langs-norskekysten-er-fullfort/", "https://www.sdir.no/fritidsbat/vis-sjovett/sjomerkesystemet/"]
 ---
