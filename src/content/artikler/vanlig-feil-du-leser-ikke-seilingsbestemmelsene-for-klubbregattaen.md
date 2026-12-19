@@ -2,6 +2,7 @@
 title: "Vanlig feil: Du leser ikke seilingsbestemmelsene før klubbregattaen"
 description: "Mange nybegynnere møter til regatta uten å lese seilingsbestemmelsene. Slik unngår du feil på bane, start, flagg og lokale regler."
 pubDate: 2026-12-19T11:50:27.169Z
+image: "/instagram/vanlig-feil-du-leser-ikke-seilingsbestemmelsene-for-klubbregattaen.png"
 tags: ["kappseilas", "klubbregatta", "nybegynnere"]
 sources: ["https://www.sailing.org/documents/racingrules", "https://ekurs.nif.no/mod/book/view.php?chapterid=1427&id=3737&lang=no", "https://brevikseilforening.no/wp-content/uploads/2026/08/Seilingsbestemmelser-Terminfestede-regattaer-BS-Revidert-13-aug-2026.pdf", "https://karmseil.no/wp-content/uploads/2026/04/Varserien-2026-Seilingsbestemmelser.pdf"]
 ---
