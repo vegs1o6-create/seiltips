@@ -2,6 +2,7 @@
 title: "Tre gode bruktbåtkjøp på Finn akkurat nå"
 description: "Vi har sammenlignet pris, alder, størrelse og utstyr på tre seilbåter som gir mye båt for pengene."
 pubDate: 2026-12-20T19:53:39.627Z
+image: "/instagram/ukens-bruktbaat-tips-2026-12-20.png"
 tags: ["bruktbåt", "finn.no", "kjøpsguide"]
 sources: ["https://www.finn.no/mobility/item/477765092", "https://www.finn.no/mobility/item/480334254", "https://www.finn.no/mobility/item/480409470"]
 ---
