@@ -2,6 +2,7 @@
 title: "Løygangen i vindkast: Slik holder du båten mer balansert"
 description: "Lær hvordan løygangen kan ta ut trykk i storseilet når vinden øker, uten at du mister all kontroll på seilet."
 pubDate: 2026-12-21T14:54:00.726Z
+image: "/instagram/loygangen-i-vindkast-slik-holder-du-baten-mer-balansert.png"
 tags: ["seiltrim", "storseil", "nybegynner"]
 sources: ["https://www.seilmagasinet.no/seiltrim-trimmetips/kick-og-loygang/930215", "https://www.quantumsails.com/en/resources-and-expertise/articles/q-tips-ask-the-experts-with-dave-flynn-from-quant", "https://www.seilmagasinet.no/praktisk-stoff-seiltrim-ukens-seilertips/seiltrim-i-hard-vind/592140"]
 ---
