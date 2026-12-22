@@ -1,40 +1,45 @@
 ---
-title: "Seilruteplan 19.–23. desember: Rolig vind, krevende sjø ved Færder"
-description: "Rolige til moderate vindforhold, men høy sjø ved Færder dag 1 og 5. Beste seilvindu er dag 3–4."
-pubDate: 2026-12-19
-periodeFra: 2026-12-19
-periodeTil: 2026-12-23
+title: "Seilruteplan 22/12–26/12: Skiftende vind, økende sjø"
+description: "Sørlig vind og brukbare innaskjærsforhold først, men økende bølger ved Færder, Hvaler og Kosterøyene mot helgen."
+pubDate: 2026-12-22
+periodeFra: 2026-12-22
+periodeTil: 2026-12-26
 tags: ["ruteplanlegging", "vaervarsel"]
 ---
 
 ## Sammendrag
-Dag 1–2 er det moderate til friske forhold på utsiden, med 2,0 m bølger ved Færder dag 1 og 9,5 m/s østavind dag 2.  
-Dag 3–4 er roligere, men med lite vind og behov for motorstøtte på flere etapper.  
-Dag 5 øker sjøen til 2,4 m ved Færder og 2,1 m ved Kosterøyene; denne dagen er lite egnet for den aktuelle båten.  
-Det beste samlede seilvinduet er dag 3–4, forutsatt at man aksepterer lav fart og eventuelt motor.
+Dag 1 er best for å komme fra Oslo til Drøbak, med svak vind innaskjærs, men allerede 10.1 m/s og 1.2 m sjø ved Færder fyr.  
+Dag 2–3 har frisk vind og 1.6 m bølger ved Færder; etappen rundt Svenner/Færder blir krevende for en lett 35-foter med to personer.  
+Fra dag 4 øker sjøen videre, og dag 5 er uegnet for denne båtprofilen på de ytre etappene.  
+Det finnes et brukbart etappevindu dag 1 og eventuelt dag 3, men ikke et klart, sammenhengende seilvindu til Kosterøyene.
 
 ## Seilføring per dag
-- **Dag 1 – 19. desember:** Oslo–Drøbak kan seiles med full rigg. Ved Færder og på utsiden: ett rev, eventuelt redusert forseil, med vind 9,0 m/s fra SØ, kast 11,5 m/s og bølgehøyde 2,0 m. Ikke planlegg å presse videre mot Kosterøyene.
-- **Dag 2 – 20. desember:** Ett rev på åpent farvann. Ved Færder er vinden 9,5 m/s fra Ø, kast 12,1 m/s og bølgehøyden 1,2 m. Forholdene er håndterbare for båten, men krevende for to personer uten vaktgående besetning.
-- **Dag 3 – 21. desember:** Full rigg i korte perioder, men motorseiling må påregnes. Vinden er 1,7–6,7 m/s i området, med bølgehøyde 0,5–0,8 m. Hold god fremdrift og unngå unødvendig lang eksponering ved Færder.
-- **Dag 4 – 22. desember:** Full rigg, eventuelt ett rev dersom sjøen bygger seg. Vind 3,3–6,8 m/s og bølgehøyde 0,8–1,1 m gir brukbare forhold, særlig fra Hvaler mot Kosterøyene.
-- **Dag 5 – 23. desember:** ⚠️ **Uegnet for planlagt etappe på utsiden.** Vind 8,1 m/s fra SSV ved Færder og bølgehøyde 2,4 m, samt 2,1 m ved Kosterøyene. Ett til dobbelt rev kan være nødvendig, men anbefalingen er å vente eller holde seg i skjermet farvann.
+- **22. desember:** Full rigg innaskjærs Oslo–Drøbak. Ta ett rev dersom turen fortsetter mot Færder; der ventes 10.1 m/s fra SSØ, kast 12.5 m/s og bølgehøyde 1.2 m. Ikke press videre sørover bare for å holde planen.
+- **23. desember:** ⚠️ Ett rev, eventuelt dobbelt rev i kastene. Ved Færder er vinden 10.7 m/s fra S, kast 13.5 m/s og bølgehøyde 1.6 m. Ved Hvaler er kastene 14.8 m/s. Krevende forhold for ikke-vaktgående besetning.
+- **24. desember:** ⚠️ Ett rev på åpent farvann. Færder har 10.9 m/s fra N, kast 13.7 m/s og bølgehøyde 1.6 m. Nordavind gir medvind sørover, men sjøen og kulingkastene krever marginer.
+- **25. desember:** ⚠️ Ett rev, med mulighet for dobbelt rev ved Færder. Bølgehøyden er 2.1 m ved både Færder og Kosterøyene, selv om vinden bare er 9.5–6.2 m/s. Unngå lange, utsatte etapper.
+- **26. desember:** ⚠️ Dobbelt rev eller motorbåt-forhold. Færder har 12.9 m/s fra SV og bølgehøyde 2.9 m; Hvaler har 9.3 m/s og 2.5 m sjø, mens Kosterøyene har 9.1 m/s og 2.7 m sjø. Dette er uegnet for planlagt seilas med lett båt og to personer.
 
 ## Ruteanbefalinger – segmentvis
-- **Oslo → Drøbak:** Beste etappe er dag 1, med avgang omtrent kl. 08–09. Vinden i Oslo er 3,9 m/s fra ØSØ, mens Drøbak har 1,4 m/s fra Ø. Passering av Drøbaksundet rundt kl. 11–12 sammenfaller med høyvann kl. 11:30 på 92 cm og lavvann kl. 11:40 på 91 cm i Drøbak, altså et svært lite tidevannsutslag og sannsynlig nær vendende vann. Planlegg likevel for strøm i det smale sundet, og hold moderat fart og god avstand til grunner. Data for bølgehøyde er 0,0 m både i Oslo og Drøbak.
-- **Drøbak → Færder:** Dag 2 er mest praktisk dersom etappen skal gjennomføres med fremdrift, men forholdene blir betydelig friskere mot utsiden. Vinden ved Færder er 9,5 m/s fra Ø, som gir omtrent kryss/halvvind på sydgående kurs, og bølgehøyden er 1,2 m. Avgang fra Drøbak tidlig, omtrent kl. 07–08, gir best margin til dagslys og mulig ankomst ved Færder etter høyvann kl. 13:30. Tidevannsdata mangler for Drøbak dag 2, så passeringen kan ikke finjusteres mot lokal strøm.
-- **Færder → Hvaler:** Dag 3 gir de roligste sjøforholdene, med 6,7 m/s fra Ø ved Færder, 0,8 m bølger og 2,6 m/s fra Ø ved Hvaler. Kursen øst/nordøst blir kryss eller slør i svak vind; motorseiling kan bli nødvendig. Avgang om morgenen er best, selv om høyvann ved Færder først er kl. 14:20. Dag 4 er også mulig, med 6,8 m/s fra SSØ ved Færder og 3,3 m/s fra ØSØ ved Hvaler; vinden blir da mer akterlig på kursen mot Hvaler. Tidevannsdata mangler ved Hvaler dag 3.
-- **Hvaler → Kosterøyene:** Dag 4 er beste tidspunkt, helst avgang om morgenen. Vinden ved Hvaler er 3,3 m/s fra ØSØ og ved Kosterøyene 3,9 m/s fra ØSØ, med bølgehøyder på henholdsvis 0,8 og 0,9 m. På sydgående kurs blir vinden omtrent slør eller kryss, og motorstøtte kan være nødvendig. Høyvann ved Hvaler er kl. 02:30, så den planlagte dagseilasens tidevannsvindu er ikke spesielt gunstig; lokale strømforhold bør følges visuelt. Tidevannsdata mangler for Kosterøyene.
+- **Oslo → Drøbak:** Beste mulighet er 22. desember om formiddagen. Vinden i Oslo er 2.9 m/s fra SØ, mens Drøbak har 4.0 m/s fra SØ. På sørlig kurs blir dette en rom slør eller slør med vinden aktenfor tvers. Bølgehøyden er 0.1 m i begge punkter. Sikt mot passering av Drøbaksundet nær høyvannet i Drøbak kl. 15:50, 97 cm over sjøkartnull. Tidevannsforskjellen er moderat, men tidspunktet kan gi gunstigere strømforhold enn rundt lavvannet kl. 21:20.
+- **Drøbak → Færder:** Unngå å planlegge denne etappen 22.–23. desember dersom komfort og sikkerhetsmargin er viktig. Dag 1 øker vinden til 10.1 m/s fra SSØ ved Færder, med 1.2 m sjø. Dag 2 er vinden 10.7 m/s fra S og kommer i hovedsak imot på sørlig kurs; bølgehøyden er 1.6 m. Dag 3, med 10.9 m/s fra N, gir bedre vindvinkel sørover, men fortsatt 1.6 m sjø og kast 13.7 m/s. På dag 2 kan Drøbaksundet passeres etter høyvannet kl. 16:30, men vindforholdene gjør ikke dette til en god totalplan. Tidevannsdata mangler i Drøbak dag 3.
+- **Færder → Hvaler:** Dag 1 er mulig med ett rev, men Færder har 1.2 m sjø og Hvaler 0.8 m. SØ–S vind gir slør eller aktenfor tvers på østlig/nordøstlig kurs. Dag 2 har S-vind 8.4 m/s ved Hvaler, kast 14.8 m/s og 1.2 m sjø; dette er gjennomførbart bare med god erfaring og redusert seilføring. Dag 3 gir N-vind 5.3 m/s, som blir mer på tvers på østkysten av fjorden, med 0.9 m sjø. Høyvann ved Hvaler er kl. 15:50 dag 2 og kl. 16:40 dag 3; bruk dette som en finjustering, ikke som grunn til å gå ut i dårlig sjø.
+- **Hvaler → Kosterøyene:** Dag 1 er den beste av de fem dagene for denne etappen: 5.7 m/s fra SSØ ved Hvaler, 4.4 m/s fra SØ ved Kosterøyene og 0.8 m sjø begge steder. På sørlig eller sørvestlig kurs blir vinden aktenfor tvers. Dag 2 gir medvind fra S, men kast 14.8 m/s og 1.5 m sjø. Dag 3 gir nordavind imot sørlig kurs, mens dag 4–5 har økende sjø til henholdsvis 2.1 og 2.7 m ved Kosterøyene. Tidevannsdata mangler ved Kosterøyene alle dagene; ved Hvaler mangler tidevannsdata dag 5.
 
 ## Timing – sydover
-Optimalt er avgang fra Oslo dag 1 rundt kl. 08–09, med planlagt stopp i Drøbak. Da unngår man å møte de friskere forholdene ved Færder før man har vurdert vind og sjø nærmere. Passering av Drøbaksundet rundt kl. 11–12 skjer nær høyvann/lavvann-vendingen ved Drøbak: høyvann kl. 11:30 på 92 cm og lavvann kl. 11:40 på 91 cm. Forskjellen er liten, men tidspunktet reduserer risikoen for en ugunstig sterk tidevannsstrøm i det trange sundet. Fortsettelsen fra Drøbak mot Færder bør tas dag 2 tidlig, omtrent kl. 07–08, men med ett rev klart på grunn av 9,5 m/s østavind og 1,2 m bølger ved Færder. Høyvann ved Færder er kl. 13:30.
+Avgang fra Oslo **22. desember cirka kl. 09:00–10:00** er den beste starten. Det gir rolig seilas til Drøbak og mulighet for å nærme seg Drøbaksundet rundt høyvannet i Oslo kl. 12:40 og høyvannet i Drøbak kl. 15:50. Passeringen bør likevel vurderes etter faktisk strøm og dybde; høyvannstidspunktet er bare en praktisk indikator på skiftende strøm.
+
+Stopp i Drøbak anbefales. Ikke forsøk å rekke Færder samme dag: ved Færder er vinden allerede 10.1 m/s fra SSØ, med kast 12.5 m/s og 1.2 m sjø. Dersom været holder seg som varslet, er dag 3 den mest interessante muligheten for videre sørover fra Drøbak. Nordavind på 10.9 m/s gir medvind på sørlig kurs, men etappen bør gjennomføres med ett rev og dagslys. Det er ingen opplysninger om fronter i datagrunnlaget.
 
 ## Timing – nordover
-For nordgående retur fra Kosterøyene peker dag 3 seg ut som beste avgang, helst om morgenen. Vinden er da svak til lett, 2,9 m/s fra ØSØ, og bølgehøyden er 0,5 m ved Kosterøyene. Motorseiling må påregnes. Tidevannsdata mangler både ved Kosterøyene og for Hvaler dag 3. Planlegg videre mot Drøbak dag 4, og sikt på passering av Drøbaksundet rundt kl. 15–16, nær høyvann kl. 15:50 på 97 cm. Unngå sen passering etter lavvann kl. 21:20 dersom strømmen setter imot. Dag 5 bør ikke brukes til den eksponerte strekningen ved Færder på grunn av 2,4 m bølger og 8,1 m/s fra SSV; vent heller i skjermet farvann eller fullfør returen innenfor fjorden.
+For avgang nordover fra Kosterøyene eller Hvaler peker **25. desember** seg ut som det minst dårlige alternativet, helst tidlig på dagen. S-vind på 6.2 m/s ved Kosterøyene og 5.4 m/s ved Hvaler gir medvind eller slør nordover, men bølgehøyden er allerede 2.1 m. Fra Hvaler mot Drøbak kan en planlegge ankomst nær høyvannet i Drøbak kl. 18:10, 93 cm over sjøkartnull; avgang fra Hvaler må da skje tidlig nok til en dagslysetappe.
+
+Tidevannsdata mangler ved Kosterøyene, så første del av returen må ikke times ut fra antatte strømforhold. Dag 26 bør unngås: bølgene øker til 2.5 m ved Hvaler og 2.7 m ved Kosterøyene, og vinden er 9.1 m/s fra SSV ved Kosterøyene.
 
 ## Konfidensvurdering
-- **Høy konfidens – dag 1–2:** Vind- og bølgebildet er tydelig. Skjermet seilas Oslo–Drøbak er rolig, mens Færder dag 1–2 får friskere vind og merkbar sjø. Tidevannsdata gir et konkret vendepunkt ved Drøbak dag 1, men mangler dag 2.
-- **Usikre indikasjoner – dag 3–5:** Prognosen viser et roligere vindregime dag 3–4, men små endringer kan gi mye motorseiling. Dag 5 peker tydelig mot dårligere forhold på utsiden, særlig ved Færder og Kosterøyene. Tidevannsdata mangler ved Kosterøyene hele perioden og ved Hvaler dag 3.
+- **Høy konfidens – dag 1–2:** Svak til frisk sørlig vind innaskjærs, men betydelig mer vind og sjø ved Færder og Hvaler. Dag 1 er klart best for Oslo–Drøbak.
+- **Moderat konfidens – dag 3:** Nordavind og fortsatt 1.6 m sjø ved Færder gir en mulig, men krevende søroveretappe. Tidevannsdata mangler i Drøbak.
+- **Usikre indikasjoner – dag 4–5:** Varslet viser økende bølgehøyde og dårligere marginer, særlig ved Færder, Hvaler og Kosterøyene. Kastverdier mangler flere steder, og tidevannsdata mangler ved Kosterøyene.
 
 ## Anbefaling
-Dra fra Oslo dag 1 og legg første natt i Drøbak, men ikke forsøk å presse videre mot Færder samme dag. Fortsett fra Drøbak tidlig dag 2 med ett rev klart, eller vent til dag 3 dersom besetningen prioriterer komfort fremfor fremdrift. Planlegg Færder–Hvaler–Kosterøyene på dag 3–4, og unngå den eksponerte kystseilasen dag 5.
+Dra gjerne fra Oslo til Drøbak 22. desember om formiddagen, men vent i Drøbak med videre sørover seilas til et faktisk værvindu bekrefter at Færder kan passeres trygt. Ikke planlegg gjennomgående seilas til Kosterøyene nå; dag 5 bør unngås, og dag 4–5 er bedre egnet til å ligge i havn enn til å gå ytre led.
