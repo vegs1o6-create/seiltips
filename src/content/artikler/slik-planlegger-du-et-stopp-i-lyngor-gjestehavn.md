@@ -2,6 +2,7 @@
 title: "Slik planlegger du et stopp i Lyngør gjestehavn"
 description: "Lyngør er en bilfri sørlandsidyll med trange sund og gjestehavn. Slik planlegger du innseilingen og får mest ut av besøket."
 pubDate: 2026-12-23T13:33:17.747Z
+image: "/instagram/slik-planlegger-du-et-stopp-i-lyngor-gjestehavn.png"
 tags: ["destinasjoner", "gjestehavner"]
 sources: ["https://www.visitsorlandet.com/listing/lyng%C3%B8r/138879306/", "https://www.visitsorlandet.com/listing/lyng%C3%B8r-island/138879301/", "https://www.ship-ohoi.com/no/artikler/lyngor-risor-og-tvedestrand-med-baat", "https://www.kystverket.no/globalassets/om-kystverket/kystkultur/fyr/sorost/lyngor-forvaltningsplan-2019---9.5.2019_red_sec_kort.pdf"]
 ---
