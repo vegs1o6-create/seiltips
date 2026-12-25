@@ -2,6 +2,7 @@
 title: "Køyekondens: Derfor trenger madrassen luft under seg"
 description: "Våt madrass skyldes ofte mer enn dårlig tørking. Slik fungerer luftingen under køya, og slik får du et tørrere sovemiljø om bord."
 pubDate: 2026-12-25T13:30:17.904Z
+image: "/instagram/koyekondens-derfor-trenger-madrassen-luft-under-seg.png"
 tags: ["livet om bord", "komfort", "madrass", "ventilasjon"]
 sources: ["https://www.seilmagasinet.no/plastfjrer-mot-kondens/334475", "https://www.seilmagasinet.no/affiliate-bedflex-jul/luke-4-fa-luft-under-madrassene/1004525", "https://www.seilmagasinet.no/utstyr/bedre-lufting-om-bord/287033", "https://www.rya.org.uk/water-safety/carbon-monoxide-safety/carbon-monoxide-safety-tips/"]
 ---
