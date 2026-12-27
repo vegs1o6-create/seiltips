@@ -2,6 +2,7 @@
 title: "Tre bruktbåtkjøp på Finn.no som skiller seg ut"
 description: "Vi har sammenlignet tre seilbåter på Finn.no og funnet gode kombinasjoner av pris, størrelse, alder og utstyr."
 pubDate: 2026-12-27T20:30:29.641Z
+image: "/instagram/ukens-bruktbaat-tips-2026-12-27.png"
 tags: ["bruktbåt", "finn.no", "kjøpsguide"]
 sources: ["https://www.finn.no/boat/forsale/ad.html?finnkode=367490043", "https://www.finn.no/boat/forsale/ad.html?finnkode=357852586", "https://www.finn.no/boat/forsale/ad.html?finnkode=357153553"]
 ---
