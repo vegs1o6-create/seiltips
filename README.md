@@ -49,8 +49,8 @@ lengre, mer tidløse artikler om seiling, vær, sikkerhet og båtliv. Skjemaet
 (`src/content.config.ts`) ligner på `news`, men har også `tags` og `sources` (URL-ene
 artikkelen er researchet fra).
 
-En GitHub Action (`.github/workflows/daglig-seilartikkel.yml`) kjører hver dag rundt
-kl. 16:25 norsk tid og bruker `scripts/daglig-seilartikkel.mjs` (ren Node.js, samme
+En GitHub Action (`.github/workflows/daglig-seilartikkel.yml`) kjører søndag og onsdag
+(planlagt ca. kl. 08:07 norsk tid, men GitHub kan være flere timer forsinket) og bruker `scripts/daglig-seilartikkel.mjs` (ren Node.js, samme
 mønster som `seilruteplanlegger.mjs`) til å:
 
 1. Se på hva som allerede er publisert i `src/content/news/` og `src/content/artikler/`

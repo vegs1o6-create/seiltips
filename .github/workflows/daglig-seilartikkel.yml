@@ -1,8 +1,8 @@
 name: Daglig seilartikkel
 
-# Kjører annenhver dag (workflowen trigges daglig, men hopper over hvis det er publisert
-# en artikkel i dag eller i går – se vaktbikkje-steget). Instagram-innlegget følger
-# artikkelen via workflow_run, så det kommer også bare annenhver dag.
+# Kjører to ganger i uken: søndag og onsdag. Instagram-innlegget følger artikkelen
+# via workflow_run, så det kommer de samme dagene. (Ukens bruktbåt-tips har egen
+# workflow og publiseres i tillegg hver søndag.)
 # Kjøretidspunkt: rundt kl. 08:00 norsk tid. GitHub Actions cron kjører alltid i UTC og
 # følger ikke sommertid, så vi legger inn to cron-tidspunkter (ett for vintertid CET,
 # ett for sommertid CEST). GitHub sin schedule-trigger kan komme flere timer for sent
@@ -14,8 +14,8 @@ name: Daglig seilartikkel
 # schedule-kjøringer da blir oftere forsinket eller droppet helt.
 on:
   schedule:
-    - cron: '7 7 * * *' # ca. 08:07 CET (vintertid, UTC+1)
-    - cron: '7 6 * * *' # ca. 08:07 CEST (sommertid, UTC+2)
+    - cron: '7 7 * * 0,3' # søndag og onsdag ca. 08:07 CET (vintertid, UTC+1)
+    - cron: '7 6 * * 0,3' # søndag og onsdag ca. 08:07 CEST (sommertid, UTC+2)
   workflow_dispatch: {} # for å kunne kjøre den manuelt ved test/feilsøking
 
 permissions:
@@ -50,7 +50,7 @@ jobs:
           allerede=$(git log --since="$siden" --until="$til" --grep='^Legg til artikkel:' --oneline -- src/content/artikler)
           if [[ -n "$allerede" ]]; then
             echo "proceed=false" >> "$GITHUB_OUTPUT"
-            echo "En artikkel er allerede publisert i går eller i dag (${oslo_i_gar}–${oslo_i_dag}) – hopper over (annenhver dag)."
+            echo "En artikkel er allerede publisert i går eller i dag (${oslo_i_gar}–${oslo_i_dag}) – hopper over (unngår duplikat)."
           else
             echo "proceed=true" >> "$GITHUB_OUTPUT"
             echo "Ingen artikkel publisert siden ${oslo_i_gar} – kjører uansett klokkeslett."
