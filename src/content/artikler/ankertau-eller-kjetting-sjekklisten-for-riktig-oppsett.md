@@ -2,6 +2,7 @@
 title: "Ankertau eller kjetting? Sjekklisten for riktig oppsett"
 description: "Kjetting, ankertau eller en kombinasjon? Slik velger du et ankeroppsett som passer båten, dybden og bunnforholdene."
 pubDate: 2026-12-27T12:59:33.332Z
+image: "/instagram/ankertau-eller-kjetting-sjekklisten-for-riktig-oppsett.png"
 tags: ["anker", "båtutstyr"]
 sources: ["https://eteo.no/teori/batforerproven/praktiske-ferdigheter/ankerteknikk-og-valg-av-ankerplass/", "https://www.westmarine.com/west-advisor/Selecting-An-Anchor-Rode.html", "https://www.westmarine.com/west-advisor/Selecting-The-Right-Anchor.html", "https://www.sdir.no/fritidsbat/vis-sjovett/bat-og-utstyr/", "https://seatronic.no/ankring-og-fortoyning/ankertau-og-kjetting"]
 ---
