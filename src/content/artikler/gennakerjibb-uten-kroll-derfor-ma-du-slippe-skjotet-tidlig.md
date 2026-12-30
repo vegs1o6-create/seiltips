@@ -2,6 +2,7 @@
 title: "Gennakerjibb uten krøll: Derfor må du slippe skjøtet tidlig"
 description: "En kontrollert gennakerjibb handler mest om riktig rekkefølge. Slik får du seilet over uten tvinn, rykk og unødvendig stress."
 pubDate: 2026-12-30T14:05:35.825Z
+image: "/instagram/gennakerjibb-uten-kroll-derfor-ma-du-slippe-skjotet-tidlig.png"
 tags: ["seiltrim", "gennaker", "manøvrering"]
 sources: ["https://www.seilmagasinet.no/ukens-seilertips-fra-nsf-jibb-med-gennaker/593134", "https://www.seilmagasinet.no/slik-jibber-du-gennakeren/575172", "https://www.seilmagasinet.no/seil-for-slr-og-lens/464273"]
 ---
